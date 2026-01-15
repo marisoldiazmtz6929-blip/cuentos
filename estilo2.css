@@ -1,0 +1,19 @@
+* {
+     background-color: black; /*cambia color de fondo de pagina*/
+     color: #fff;/*cambia color de letra*/
+     font-family: Arial; /*cambia tipo de letra*/
+}
+body { 
+ margin: 5%;
+
+  h1{ color: orange;
+   text-align: center;/*Alineación de texto*/
+font-size: 50px;
+}
+
+p{
+font-size: 18px;
+color: green;
+}
+
+p.tres {color:blue;}
